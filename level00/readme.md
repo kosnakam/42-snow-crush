@@ -11,10 +11,10 @@ flag00 flag00
 ```
 
 **Explanation:**
-- `id`			: Print real and effective user and group IDs.
-- `stat`		: Display file or file system status.
-- `-c`			: Use the specified FORMAT instead of the default.
-- `'%U %G'`		: %U user ID of owner, %G group name of owner.
+- `id`				: Print real and effective user and group IDs.
+- `stat`			: Display file or file system status.
+- `-c`				: Use the specified FORMAT instead of the default.
+- `'%U %G'`			: %U user ID of owner, %G group name of owner.
 
 ## 2. Find all the files owned by the user and the group 'flag00'
 
@@ -28,9 +28,9 @@ level00@snowcrash:~$ find / -group flag00 2>/dev/null
 ```
 
 **Explanation:**
-- `find`		: Search for files in a directory hierarchy.
-- `-user`		: File is owned by user uname (numeric user ID allowed).
-- `2>/dev/null`	: Redirects error messages to "/dev/null" to avoid clutter from permission errors.
+- `find`			: Search for files in a directory hierarchy.
+- `-user`			: File is owned by user uname (numeric user ID allowed).
+- `2>/dev/null`		: Redirects error messages to "/dev/null" to avoid clutter from permission errors.
 
 ## 3. Investigation of the suspicious file 'hiro'
 
@@ -43,9 +43,9 @@ level00@snowcrash:~$ file /opt/snowcrash/level00/hiro
 ```
 
 **Explanation:**
-- `-r-sr-x---`	: 's' means that this file is SUID.
-- `file`		: Determine file type.
-- `ELF`			: Format of Executable and Linking Format (ELF) files
+- `-r-sr-x---`		: 's' means that this file is SUID.
+- `file`			: Determine file type.
+- `ELF`				: Format of Executable and Linking Format (ELF) files
 - `not stripped`: 'strip' refers to the process of removing debug information and symbol tables that are required for execution.
 
 ## 4. Analyzing symbols and section structure
@@ -65,13 +65,13 @@ level00@snowcrash:~$ nm -C /opt/snowcrash/level00/hiro
 ```
 
 **Explanation:**
-- `nm`			: List symbols from object files.
-- `-C`			: Decode low-level symbol names into user-level names.
-- `T/t`			: Function in the .text section.
-- `R/r`			: Constants, strings, arrays, etc.
-- `D/d`			: Initialised grobal variables in the .data section.
-- `B/b`			: Uninitialised grobal variables in the .bss section.
-- `U`			: External references.
+- `nm`				: List symbols from object files.
+- `-C`				: Decode low-level symbol names into user-level names.
+- `T/t`				: Function in the .text section.
+- `R/r`				: Constants, strings, arrays, etc.
+- `D/d`				: Initialised grobal variables in the .data section.
+- `B/b`				: Uninitialised grobal variables in the .bss section.
+- `U`				: External references.
 
 
 ```bash
@@ -89,8 +89,8 @@ Section Headers:
 ```
 
 **Explanation:**
-- `readelf`		: Displays information about one or more ELF format object files.
-- `-S`			: Displays the information contained in the file's section headers, if it has any.
+- `readelf`			: Displays information about one or more ELF format object files.
+- `-S`				: Displays the information contained in the file's section headers, if it has any.
 
 ## 5. Extracting the token via strings and hex dump
 
@@ -106,7 +106,7 @@ level00@snowcrash:~$ strings /opt/snowcrash/level00/hiro
 ```
 
 **Explanation:**
-- `strings`		: Print the sequences of printable characters in files.
+- `strings`			: Print the sequences of printable characters in files.
 
 ```bash
 level00@snowcrash:~$ readelf -x .flag_data /opt/snowcrash/level00/hiro
@@ -117,4 +117,4 @@ Hex dump of section '.flag_data':
 ```
 
 **Explanation:**
-- `-x`			: Displays the contents of the indicated section as a hexadecimal bytes.
+- `-x`				: Displays the contents of the indicated section as a hexadecimal bytes.
