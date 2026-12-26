@@ -118,3 +118,16 @@ Hex dump of section '.flag_data':
 
 **Explanation:**
 - `-x`				: Displays the contents of the indicated section as a hexadecimal bytes.
+
+## 6. What is this file for?
+
+```bash
+level00@snowcrash:~$ nm /opt/snowcrash/level00/hiro
+...
+0000000000001e81 t check_policy_version
+0000000000001eab t check_session_timeout
+0000000000001f12 t check_terminal
+...
+0000000000002456 t run_restricted_shell
+...
+```
