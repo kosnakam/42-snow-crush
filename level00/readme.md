@@ -51,7 +51,7 @@ level00@snowcrash:~$ file /opt/snowcrash/level00/hiro
 ## 4. Analyzing symbols and section structure
 
 ```bash
-level00@snowcrash:~$ nm -C /opt/snowcrash/level00/hiro
+level00@snowcrash:~$ nm /opt/snowcrash/level00/hiro
 000000000000038c r __abi_tag
                  U atoi@GLIBC_2.2.5
 000000000000175a t audit_event
@@ -66,7 +66,6 @@ level00@snowcrash:~$ nm -C /opt/snowcrash/level00/hiro
 
 **Explanation:**
 - `nm`				: List symbols from object files.
-- `-C`				: Decode low-level symbol names into user-level names.
 - `T/t`				: Function in the .text section.
 - `R/r`				: Constants, strings, arrays, etc.
 - `D/d`				: Initialised grobal variables in the .data section.
