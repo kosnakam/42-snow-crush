@@ -6,7 +6,7 @@
 level00@snowcrash:~$ id
 uid=1001(level00) gid=1003(level00) groups=1003(level00),1001(levelgroup)
 
-level00@snowcrash:~$ stat -c '%U %G' ~/flag00
+level00@snowcrash:~$ stat -c '%U %G' /home/flag00
 flag00 flag00
 ```
 
