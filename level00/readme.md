@@ -35,7 +35,7 @@ level00@snowcrash:~$ find / -group flag00 2>/dev/null
 ## 3. Investigation of the suspicious file 'hiro'
 
 ```bash
-level00@snowcrash:~$ ls -l /opt/snowcrash/level00/hiro
+level00@snowcrash:~$ ll /opt/snowcrash/level00/hiro
 -r-sr-x--- 1 flag00 level00 27112 Jun  9  2026 /opt/snowcrash/level00/hiro
 
 level00@snowcrash:~$ file /opt/snowcrash/level00/hiro
