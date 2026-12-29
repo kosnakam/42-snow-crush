@@ -29,6 +29,14 @@ level04@snowcrash:~$ systemctl list-timers --all --no-pager
 NEXT                            LEFT LAST                              PASSED UNIT                           ACTIVATES                       
 Tue 2026-12-29 14:49:45 UTC       6s Tue 2026-12-29 14:49:14 UTC      23s ago babel.timer                    babel.service
 ...
+level04@snowcrash:~$ systemctl status babel.service 
+○ babel.service - Babel configuration generator (one-shot)
+     Loaded: loaded (/etc/systemd/system/babel.service; static)
+     Active: inactive (dead) since Tue 2026-12-29 15:35:33 UTC; 18s ago
+TriggeredBy: ● babel.timer
+    Process: 10816 ExecStart=/opt/snowcrash/level04/babel.sh (code=exited, status=0/SUCCESS)
+   Main PID: 10816 (code=exited, status=0/SUCCESS)
+        CPU: 16ms
 ```
 
 ## 3. Inspect babel.sh
@@ -67,7 +75,7 @@ fi
 ## 4. Checkt the permissions for template.m4
 
 ```bash
-level04@snowcrash:~$ ls -la /var/lib/babel/templates/
+level04@snowcrash:~$ ll /var/lib/babel/templates/
 total 16
 drwxrwxr-x 2 root   babel 4096 Jun  9  2026 .
 drwxr-xr-x 3 flag04 root  4096 Jun  9  2026 ..
