@@ -21,7 +21,7 @@ level03@snowcrash:~$ find / -group burbclave 2>/dev/null
 /var/lib/burbclave/staging
 ```
 
-## 3. Check permission of suspecious files
+## 3. Check the permissions for suspecious files
 
 ```bash
 level03@snowcrash:~$ l -al /opt/snowcrash/level03/
