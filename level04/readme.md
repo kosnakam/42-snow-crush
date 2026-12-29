@@ -1,6 +1,6 @@
 # LEVEL04
 
-## 1. Investigation of the user 'level04' and find all the files owend by the user 'flag04' and the group 'babel'.
+## 1. Investigation of the user 'level04' and find all the files owned by the user 'flag04' and the group 'babel'.
 
 ```bash
 level04@snowcrash:~$ id
