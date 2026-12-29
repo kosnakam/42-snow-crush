@@ -58,3 +58,5 @@ RestartSec=5
 [Install]
 WantedBy=multi-user.target
 ```
+
+- `systemctl`		: Control the systemd system and service manager.
