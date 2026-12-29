@@ -1,6 +1,6 @@
 # LEVEL05
 
-## 1. Investigation of the user 'level05' and Find all the files owend by the user 'flag05'.
+## 1. Investigation of the user 'level05' and Find all the files owend by the user 'flag05' and the group 'metaverse'.
 
 ```bash
 level05@snowcrash:~$ id
