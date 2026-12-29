@@ -46,7 +46,7 @@ WantedBy=multi-user.target
 ## 4. Inspect /tmp/kourier_delivery.tmp
 
 ```bash
-level02@snowcrash:~$ ls -l /tmp/kourier_delivery.tmp 
+level02@snowcrash:~$ ll /tmp/kourier_delivery.tmp 
 -rw-r--r-- 1 flag02 flag02 27 Dec 26 15:23 /tmp/kourier_delivery.tmp
 level02@snowcrash:~$ cat /tmp/kourier_delivery.tmp 
 qi0mauch9ahksha8b6dfe3p0kq
@@ -55,7 +55,7 @@ qi0mauch9ahksha8b6dfe3p0kq
 ## 5. Another way to identify (Inspect execute file)
 
 ```bash
-level02@snowcrash:~$ ls -l /opt/snowcrash/level02/kourier 
+level02@snowcrash:~$ ll /opt/snowcrash/level02/kourier 
 -rwxr-xr-x 1 root root 26696 Jun  9  2026 /opt/snowcrash/level02/kourier
 level02@snowcrash:~$ file /opt/snowcrash/level02/kourier 
 /opt/snowcrash/level02/kourier: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=cf6c2e2015f51e550f7560692721f61293995a6e, for GNU/Linux 3.2.0, not stripped
