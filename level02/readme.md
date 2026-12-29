@@ -73,4 +73,4 @@ qi0mauch9ahksha8b6dfe3p0kq
 
 - `/tmp/*.tmp`			: Daemons often write intermediate output to these files before moving it sending it, or deleting it-especially when a process lacks write access to its own config/state directory.
 
-- `kourier`				: It is running as deamon in the background as a session leader. Because 'ps' shows Ss. When a background deamon creates a temporary file in /tmp, it sets the permissions to 0644 instead of 0600.
+- `kourier`				: It is running as deamon in the background as a session leader. Because 'ps' shows Ss. When a background deamon creates a temporary file in /tmp, it sets the permission to 0644 instead of 0600.
