@@ -58,6 +58,9 @@ sub main
 ...
 ```
 
+**Explanation:**
+- `if ($line =~ /$pattern/)`	: Perl can do regular expression code execution. (?{system...})
+
 ## 3. Creat raven.conf
 
 ```bash
