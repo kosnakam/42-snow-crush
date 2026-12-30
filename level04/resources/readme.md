@@ -72,7 +72,7 @@ fi
 **Explanation:**
 - `.m4`			: Files with the .m4 extension are processed by the m4 macro processor. It has 'syscmd()' macro which executes the specified command and embeds its standard output directly as the result of macro expansion.
 
-## 4. Checkt the permissions for template.m4
+## 4. Check the permissions for template.m4
 
 ```bash
 level04@snowcrash:~$ ll /var/lib/babel/templates/
