@@ -43,7 +43,7 @@ drwxr-xr-x 18 root root      4096 Jun  9  2026 ../
 -rw-r--r--  1 root root       855 Jun  9  2026 metaverse.wat
 ```
 
-## 4. Creat the file which 
+## 4. Creat the exploit.wat
 
 ```bash
 level05@snowcrash:~$ cat > /tmp/exploit.wat <<'EOF'
